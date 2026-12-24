@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "projects": [
     {
       "id": 0,
       "name": "Žeriav s navijakom",
-      "cat": "Stroje",
+      "cat": "Mechanika",
       "time": "40",
       "mat": [
         "Pevná otvorená škatuľa široká 16 cm a vysoká 18 cm",
@@ -14,14 +14,15 @@
         "papierový pohárik vysoký 5 cm",
         "2 šnúrky po 14 cm",
         "páska a štipec",
-        "papierová guľôčka"
+        "papierová guľôčka",
+        "Voliteľne • tavná pištoľ a odrezky kartónu"
       ],
-      "warn": "Dospelý spraví všetky otvory. Zdvíhaj len ľahký papier a špagát nedávaj okolo krku.",
+      "warn": "Dospelý spraví všetky otvory. Zdvíhaj len ľahký papier a špagát nedávaj okolo krku. S tavnou pištoľou pracuje iba dospelý.",
       "why": "Na hrubšiu os sa pri jednej otáčke navinie viac lanka. Omotaj stred ceruzky kartónom a porovnaj zdvih po dvoch otáčkach.",
       "steps": [
         [
-          "Postav vežu",
-          "Otvorenú škatuľu postav dnom na stôl. V strede protiľahlých bočníc vyznač body 3 cm pod okrajom. Dospelý urobí otvory o máličko širšie ako ceruzka.",
+          "Vyznač dva otvory",
+          "Použi škatuľu bez veka, otvorom hore. Na každej z dvoch protiľahlých bočníc nájdi stred šírky. Od horného okraja odmeraj 3 cm nadol. Dospelý v oboch bodoch spraví otvor tesne širší než ceruzka.",
           "M65 35V156H255V35L242 22H78Z:s M65 35H255V156H65Z:w M65 52H79M241 52H255:r"
         ],
         [
@@ -30,21 +31,25 @@
           "M40 48H280V57H40Z:y M51 49V56M269 49V56:r"
         ],
         [
-          "Zaves košík",
-          "Dospelý spraví štyri dierky pri okraji pohárika. Prepoj protiľahlé dvojice šnúrkami. V strede ich zviaž so špagátom. Druhý koniec prilep páskou do stredu ceruzky a naviň prebytok.",
+          "Zaves košík na os",
+          "Dospelý spraví v poháriku 4 dierky oproti sebe. Cez každý protiľahlý pár priviaž jednu 14 cm šnúrku ako ucho. Obe uchá hore zachyť 35 cm špagátom. Jeho druhý koniec prilep páskou do stredu ceruzky a naviň voľný koniec.",
           "M160 53V88L128 114M160 88L192 114:n M126 114H194L187 148H133Z:t M148 46V59H172V46Z:r"
         ],
         [
-          "Zaisti náklad",
-          "Vlož guľôčku a otáčaj ceruzkou. Keď pohárik vystúpi, pripni štipec na vyčnievajúci koniec tak, aby sa jeho rúčky opreli o horný okraj bočnice. Pri spúšťaní drž os a odopni štipec.",
+          "Zdvihni a zabrzdi",
+          "Otáčaj ceruzkou, kým sa košík zdvihne o 5 cm. Drž os. Na jej koniec zvonka pripni štipec tak, aby rúčky pri spätnom otočení narazili na horný okraj bočnice. Pomaly uvoľni os. Ak štipec kĺže, navíjaj s rukou na osi.",
           "M263 58L247 14L257 10L273 52Z:r M214 130V81M205 90L214 81L223 90:n"
         ]
+      ],
+      "glue": [
+        1,
+        "Dospelý môže zospodu spevniť rohy škatule kúskami kartónu. Os aj otvory nechaj čisté."
       ]
     },
     {
       "id": 1,
       "name": "Autíčko na gumičku",
-      "cat": "Stroje",
+      "cat": "Mechanika",
       "time": "45",
       "mat": [
         "Kartón 16 × 8 cm",
@@ -52,9 +57,10 @@
         "2 tupé osky po 13 cm",
         "slamka s otvorom širším než osky",
         "gumička s dĺžkou asi 10 cm",
-        "páska a lepiaca hmota"
+        "páska a lepiaca hmota",
+        "Voliteľne • tavná pištoľ a odrezky kartónu"
       ],
-      "warn": "Dospelý vyreže diely a prepichne stredy. Použi nepoškodenú gumičku, naťahuj ju len mierne a drž tvár bokom.",
+      "warn": "Dospelý vyreže diely a prepichne stredy. Použi nepoškodenú gumičku, naťahuj ju len mierne a drž tvár bokom. S tavnou pištoľou pracuje iba dospelý.",
       "why": "Napnutá gumička roztočí zadnú os. Ak kolesá prešmykujú, vyskúšaj drsnejšiu podlahu. Ak auto zatáča, skontroluj stredy kolies.",
       "steps": [
         [
@@ -63,8 +69,8 @@
           "M64 42H256V138H64V114H124V66H64Z:s"
         ],
         [
-          "Ulož nápravy",
-          "Prilep vpredu 7 cm slamky a vzadu dva kúsky po 1,5 cm na bočné pásy. Stredy sú 2 cm od koncov auta. Cez slamky prevleč osky, ktoré musia byť rovnobežné.",
+          "Nasaď dve nápravy",
+          "Na spodku vyznač dve čiary naprieč, každú 2 cm od kratšieho okraja. K prednej prilep 7 cm slamku. Na oba zadné pásy prilep po 1,5 cm slamky. Prestrč osky. Zadná os vedie aj cez voľný výrez.",
           "M88 15V164M232 15V164:n M82 46H94V63H82ZM82 117H94V134H82ZM226 48H238V132H226Z:t"
         ],
         [
@@ -73,10 +79,14 @@
           "M52 22H124V34H52ZM52 146H124V158H52ZM196 22H268V34H196ZM196 146H268V158H196Z:n"
         ],
         [
-          "Pridaj pohon",
-          "Jeden koniec gumičky prilep k podvozku 4 cm od prednej hrany, druhý k stredu zadnej osky. Páska sa nesmie dotýkať slamiek. Polož auto na kolesá, potiahni ho trochu dozadu a pusť.",
+          "Napni gumičku",
+          "Jednu stranu slučky prilep páskou na spodok 4 cm od prednej hrany. Druhú prichyť o zadnú os medzi slamkami. Otoč auto na kolesá a potiahni ho dozadu len pár centimetrov. Keď cítiš mierny ťah, pusť ho.",
           "M88 86L208 83V97L88 94Z:r M200 76H214V104H200Z:y"
         ]
+      ],
+      "glue": [
+        2,
+        "Dospelý dá malé bodky pod stredy slamiek. Konce zostanú otvorené. Osky zasuň až po vychladnutí."
       ]
     },
     {
@@ -156,7 +166,7 @@
     {
       "id": 4,
       "name": "Hydraulický zdvihák",
-      "cat": "Voda",
+      "cat": "Hydraulika",
       "time": "30",
       "mat": [
         "2 nové plastové striekačky po 20 ml bez ihiel",
@@ -164,9 +174,10 @@
         "miska s vodou",
         "pevný pohár",
         "lepiaca páska",
-        "papierová plošina 6 × 6 cm"
+        "papierová plošina 6 × 6 cm",
+        "Voliteľne • tavná pištoľ a odrezky kartónu"
       ],
-      "warn": "Pracujte nad táckou mimo elektriny. Použi výlučne striekačky bez ihiel. Ak piest kladie odpor, netlač silou.",
+      "warn": "Pracujte nad táckou mimo elektriny. Použi výlučne striekačky bez ihiel. Ak piest kladie odpor, netlač silou. S tavnou pištoľou pracuje iba dospelý.",
       "why": "Voda prenáša tlak do druhého valca. Pri rovnakých striekačkách sa piesty posunú približne rovnako. Pružný chod často spôsobuje vzduch v hadičke.",
       "steps": [
         [
@@ -180,8 +191,8 @@
           "M122 87Q151 87 151 133T224 141V117:bline M206 50H242V119H206Z:w M210 111H238M224 111V60M210 60H238:n"
         ],
         [
-          "Postav zdvihák",
-          "Druhú striekačku prilep zvonka k pevnému poháru koncovkou nadol. Hadička musí mať pod ňou miesto na ohyb. Vrch piesta má byť nad okrajom pohára. Prilep naň plošinu.",
+          "Upevni zvislý valec",
+          "Druhú striekačku pripevni dvoma pásikmi pásky zvonka k pevnému poháru stojacemu hore dnom. Vývod aj ohyb hadičky nech sú nad stolom. Na plochý koniec piesta prilep páskou stred plošiny 6 × 6 cm.",
           "M246 76H306L298 158H250Z:y M189 49H259V59H189Z:t M203 84H264V98H203Z:r"
         ],
         [
@@ -189,12 +200,16 @@
           "Polož na plošinu malú papierovú figúrku. Pomaly zatlač prvý piest o 5 ml. Na návrat jemne zatlač druhý piest, kým prvý voľne ustupuje.",
           "M176 76V23M168 32L176 23L184 32:n M206 40L224 16L242 40Z:r"
         ]
+      ],
+      "glue": [
+        3,
+        "Dospelý môže prilepiť dve vrstvy kartónu plošiny k sebe. Na piest použi pásku."
       ]
     },
     {
       "id": 5,
       "name": "Most z harmoniky",
-      "cat": "Stavby",
+      "cat": "Mechanika",
       "time": "15",
       "mat": [
         "2 rovnako vysoké knihy",
@@ -230,7 +245,7 @@
     {
       "id": 6,
       "name": "Lanovka na šnúrke",
-      "cat": "Stroje",
+      "cat": "Mechanika",
       "time": "20",
       "mat": [
         "Šnúrka 1 m",
@@ -268,7 +283,7 @@
     {
       "id": 7,
       "name": "Vodné koleso",
-      "cat": "Voda",
+      "cat": "Mechanika",
       "time": "35",
       "mat": [
         "2 kruhy z plastového viečka s priemerom 9 cm",
@@ -292,13 +307,13 @@
           "M160 24V67M217 56L179 78M217 122L179 100M160 154V111M103 122L141 100M103 56L141 78:bline"
         ],
         [
-          "Vlož os",
-          "Prilep druhý kruh na voľné hrany lopatiek. Os prestrč stredmi a upevni páskou k obom kruhom. Polož ju cez okraje nádoby. Koleso sa nesmie dotýkať dna.",
+          "Polož os do lôžok",
+          "Prilep druhý kruh k lopatkám. Prestrč os cez oba stredy a prichyť ju páskou ku kruhom. Na protiľahlé okraje nádoby prilep vždy dve malé zarážky z poskladanej pásky. Medzi nimi nechaj pre os medzeru o 2 mm širšiu než os.",
           "M16 86H304V93H16Z:y M49 94V170H271V94:n"
         ],
         [
           "Roztoč mlyn",
-          "Pomaly lej vodu z malej výšky na pravú stranu kolesa medzi bočné kruhy. Ak sa netočí, skontroluj, či sa os môže voľne kotúľať a rukou ju vráť na stred nádoby.",
+          "Polož os do lôžok. Pomaly lej vodu z malej výšky na pravú stranu kolesa medzi bočné kruhy. Ak sa netočí, vypusti prebytočnú vodu a skontroluj, že os v lôžkach nedrhne.",
           "M207 9V48M197 37L207 48L217 37:bline"
         ]
       ]
@@ -306,7 +321,7 @@
     {
       "id": 8,
       "name": "Hojdačková váha",
-      "cat": "Stroje",
+      "cat": "Mechanika",
       "time": "15",
       "mat": [
         "Pravítko 30 cm",
@@ -342,15 +357,16 @@
     {
       "id": 9,
       "name": "Tunel pre autíčko",
-      "cat": "Stavby",
+      "cat": "Mechanika",
       "time": "10",
       "mat": [
         "3 listy A4",
         "lepiaca páska",
         "tenký kartón 22 × 22 cm",
-        "papierové poháriky"
+        "papierové poháriky",
+        "Voliteľne • tavná pištoľ a odrezky kartónu"
       ],
-      "warn": "Použi len ľahké predmety. Nestavaj na konci stola.",
+      "warn": "Použi len ľahké predmety. Nestavaj na konci stola. S tavnou pištoľou pracuje iba dospelý.",
       "why": "Zrolovaný papier sa pri zaťažení zhora ťažšie prehne. Porovnaj valec s rovnakým listom poskladaným na hranol.",
       "steps": [
         [
@@ -373,6 +389,10 @@
           "Na strechu nad stred trojuholníka polož prázdny pohárik. Pridávaj ďalšie po jednom. Ak sa stĺp pokrčí, skonči.",
           "M144 5H176L172 31H148Z:r"
         ]
+      ],
+      "glue": [
+        1,
+        "Dospelý môže namiesto pásky zlepiť presah papiera. Na hrane stĺpa nesmie ostať hrča."
       ]
     },
     {
@@ -414,7 +434,7 @@
     {
       "id": 11,
       "name": "Pokus s kyvadlom",
-      "cat": "Stroje",
+      "cat": "Mechanika",
       "time": "15",
       "mat": [
         "Šnúrka 40 cm",
@@ -445,6 +465,136 @@
           "Porovnaj dĺžky",
           "Teraz skráť voľnú dĺžku na 15 cm. Vychýľ guľôčku asi 2 cm a rovnako zmeraj desať kmitov. Oba časy vydeľ desiatimi.",
           "M160 73A12 12 0 1 1 159.9 73Z:t"
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Svetlo do domčeka",
+      "cat": "Elektrika",
+      "time": "20",
+      "mat": [
+        "Držiak na 2 AA zapojené do série s vodičmi",
+        "2 rovnaké nové 1,5 V AA batérie",
+        "LED modul na 3 V DC so vstavaným odporom a vodičmi",
+        "Vypínač s dvoma vývodmi",
+        "3 izolované spojky pre dané vodiče",
+        "Kartón 18 × 12 cm, páska",
+        "Voliteľne • tavná pištoľ a kartón na striešku"
+      ],
+      "warn": "Zapája a kontroluje dospelý bez batérií. Použi len držiak 2 × AA. Nikdy nespájaj priamo plus s mínusom. Pri zahrievaní prestaň a dospelý odpojí napájanie. S tavnou pištoľou pracuje iba dospelý.",
+      "why": "Obvodom tečie prúd iba pri uzavretej ceste od jedného pólu cez spotrebič k druhému. Vypínač zostane zopnutý aj po pustení. Vyskúšaj, ako priesvitný papier rozptýli svetlo.",
+      "glue": [
+        1,
+        "Dospelý môže zlepiť kartónovú striešku samostatne. Elektroniku upevni páskou až po vychladnutí."
+      ],
+      "steps": [
+        [
+          "Rozlož súčiastky",
+          "Vľavo prichyť páskou prázdny držiak, hore vypínač a vpravo LED modul. Nechaj priestor pre vodiče. Na zapojenie použite súčiastky s pripravenými izolovanými vývodmi.",
+          "M24 50H89V136H24Z:y M133 28H186V53H133Z:t M228 56H288V122H228Z:w"
+        ],
+        [
+          "Pripoj plus",
+          "Dospelý spojí v prvej izolovanej spojke červený vodič držiaka s jedným vývodom spínača. V druhom spoji prepoj druhý vývod spínača s plusom spotrebiča. Riaďte sa označením + a − na dieloch.",
+          "M55 50V40H133M186 40H258V56:r"
+        ],
+        [
+          "Uzavri cestu späť",
+          "Treťou samostatnou spojkou prepoj mínus spotrebiča s čiernym vodičom držiaka. Dospelý skontroluje, že mimo spojok netrčí kov a obe vetvy sa nikde priamo nedotýkajú. Batérie zatiaľ nevkladaj.",
+          "M55 136V154H258V122:n"
+        ],
+        [
+          "Vyskúšaj obvod",
+          "Pri vypnutom spínači vloží dospelý batérie podľa značiek v držiaku. Zapni vypínač. LED sa má rozsvietiť. Potom vypni. Pred úpravami aj po hre batérie vyberte.",
+          "M138 40H182:n M241 70H275V106H241Z:y"
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Zvonček pri dverách",
+      "cat": "Elektrika",
+      "time": "20",
+      "mat": [
+        "Držiak na 2 AA zapojené do série s vodičmi",
+        "2 rovnaké nové 1,5 V AA batérie",
+        "Aktívny bzučiak na 3 V DC s vodičmi",
+        "Spínacie tlačidlo NO s dvoma vývodmi",
+        "3 izolované spojky pre dané vodiče",
+        "Kartón 18 × 12 cm, páska",
+        "Voliteľne • tavná pištoľ a kartón na striešku"
+      ],
+      "warn": "Zapája a kontroluje dospelý bez batérií. Použi len držiak 2 × AA. Nikdy nespájaj priamo plus s mínusom. Pri zahrievaní prestaň a dospelý odpojí napájanie. Bzučiak drž ďaleko od uší. S tavnou pištoľou pracuje iba dospelý.",
+      "why": "Obvodom tečie prúd iba pri uzavretej ceste od jedného pólu cez spotrebič k druhému. Tlačidlo cestu po uvoľnení preruší. Vyskúšaj rytmus krátkych stlačení.",
+      "glue": [
+        1,
+        "Dospelý môže zlepiť kartónovú striešku samostatne. Elektroniku upevni páskou až po vychladnutí."
+      ],
+      "steps": [
+        [
+          "Rozlož súčiastky",
+          "Vľavo prichyť páskou prázdny držiak, hore tlačidlo a vpravo bzučiak. Nechaj priestor pre vodiče. Na zapojenie použite súčiastky s pripravenými izolovanými vývodmi.",
+          "M24 50H89V136H24Z:y M133 28H186V53H133Z:t M228 56H288V122H228Z:w"
+        ],
+        [
+          "Pripoj plus",
+          "Dospelý spojí v prvej izolovanej spojke červený vodič držiaka s jedným vývodom spínača. V druhom spoji prepoj druhý vývod spínača s plusom spotrebiča. Riaďte sa označením + a − na dieloch.",
+          "M55 50V40H133M186 40H258V56:r"
+        ],
+        [
+          "Uzavri cestu späť",
+          "Treťou samostatnou spojkou prepoj mínus spotrebiča s čiernym vodičom držiaka. Dospelý skontroluje, že mimo spojok netrčí kov a obe vetvy sa nikde priamo nedotýkajú. Batérie zatiaľ nevkladaj.",
+          "M55 136V154H258V122:n"
+        ],
+        [
+          "Vyskúšaj obvod",
+          "Pri vypnutom spínači vloží dospelý batérie podľa značiek v držiaku. Krátko stlač tlačidlo a pusť ho. Zvuk má prestať. Pred úpravami aj po hre batérie vyberte.",
+          "M138 40H182:n M241 70H275V106H241Z:y"
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Hydraulický posúvač",
+      "time": "35",
+      "cat": "Hydraulika",
+      "mat": [
+        "2 nové striekačky 20 ml bez ihiel",
+        "Hadička 35 cm tesne pasujúca na vývody",
+        "Tácka, voda a páska",
+        "Kartón 32 × 12 cm",
+        "2 kartónové lišty 12 × 2 cm",
+        "Kartón 8 × 4 cm na jazdca",
+        "Ľahká kocka z papiera",
+        "Voliteľne • tavná pištoľ"
+      ],
+      "warn": "Pracujte na tácke mimo elektriny. Použite iba striekačky bez ihiel. Pred plnením odložte odpojenú pištoľ mimo vody. Ak sa posúvač zasekne, netlač silou. S tavnou pištoľou pracuje iba dospelý.",
+      "why": "Voda prenesie tlak do druhého valca a vysunie jeho piest. Vyskúšaj posun o 2 ml a o 4 ml. Pri rovnakých striekačkách by sa mala dráha približne zdvojnásobiť.",
+      "glue": [
+        1,
+        "Dospelý môže prilepiť dlhé hrany líšt k podložke. Zvyšky lepidla nesmú trčať do dráhy. Nechaj vychladnúť a odlož pištoľ."
+      ],
+      "steps": [
+        [
+          "Postav dráhu",
+          "Na pravý koniec podložky 32 × 12 cm postav dve rovnobežné lišty dlhé 12 cm. Upevni ich páskou zvonka. Medzi vnútornými stenami nechaj 9 cm. Prehni kartón 8 × 4 cm pozdĺžne do L s dvoma 2 cm ramenami.",
+          "M12 30H308V150H12Z:s M190 44H299V52H190ZM190 128H299V136H190Z:t"
+        ],
+        [
+          "Vytlač vzduch",
+          "Nasaď hadičku na prvú striekačku. Voľný koniec ponor do vody. Pomaly nasávaj a vytláčaj vodu, až kým nevidíš bubliny. Ponechaj 15 ml. Pod hladinou pripoj druhú striekačku s úplne zatlačeným piestom. Osuš ich.",
+          "M22 64H52V121H22Z:b M37 121V139H75V90H91:bline"
+        ],
+        [
+          "Pripoj jazdca",
+          "Druhý valec prilep páskou vodorovne tak, aby jeho piest smeroval doprava do stredu dráhy. Na plochý koniec piesta prilep zvislú stenu jazdca. Jeho spodné rameno smeruje dopredu a kĺže po dne.",
+          "M92 76H166V104H92Z:w M166 90H198:n M198 56H208V124H198Z:r"
+        ],
+        [
+          "Presuň kocku",
+          "Pred jazdca polož papierovú kocku. Zatlač prvý piest z 15 na 10 ml. Na návrat jemne zatlač späť druhý piest. Prvý pritom musí mať priestor vysunúť sa.",
+          "M226 76H254V104H226Z:y M259 90H291M282 81L291 90L282 99:n"
         ]
       ]
     }
