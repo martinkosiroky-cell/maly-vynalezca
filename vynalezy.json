@@ -1,0 +1,452 @@
+{
+  "schema": 1,
+  "version": 2,
+  "projects": [
+    {
+      "id": 0,
+      "name": "Žeriav s navijakom",
+      "cat": "Stroje",
+      "time": "40",
+      "mat": [
+        "Pevná otvorená škatuľa široká 16 cm a vysoká 18 cm",
+        "ceruzka dlhá 20 cm",
+        "špagát 35 cm",
+        "papierový pohárik vysoký 5 cm",
+        "2 šnúrky po 14 cm",
+        "páska a štipec",
+        "papierová guľôčka"
+      ],
+      "warn": "Dospelý spraví všetky otvory. Zdvíhaj len ľahký papier a špagát nedávaj okolo krku.",
+      "why": "Na hrubšiu os sa pri jednej otáčke navinie viac lanka. Omotaj stred ceruzky kartónom a porovnaj zdvih po dvoch otáčkach.",
+      "steps": [
+        [
+          "Postav vežu",
+          "Otvorenú škatuľu postav dnom na stôl. V strede protiľahlých bočníc vyznač body 3 cm pod okrajom. Dospelý urobí otvory o máličko širšie ako ceruzka.",
+          "M65 35V156H255V35L242 22H78Z:s M65 35H255V156H65Z:w M65 52H79M241 52H255:r"
+        ],
+        [
+          "Vlož os",
+          "Prestrč ceruzku cez oba otvory. Na oboch stranách má vyčnievať asi 2 cm. Skús ju otočiť. Ak drhne, dospelý mierne zväčší otvory.",
+          "M40 48H280V57H40Z:y M51 49V56M269 49V56:r"
+        ],
+        [
+          "Zaves košík",
+          "Dospelý spraví štyri dierky pri okraji pohárika. Prepoj protiľahlé dvojice šnúrkami. V strede ich zviaž so špagátom. Druhý koniec prilep páskou do stredu ceruzky a naviň prebytok.",
+          "M160 53V88L128 114M160 88L192 114:n M126 114H194L187 148H133Z:t M148 46V59H172V46Z:r"
+        ],
+        [
+          "Zaisti náklad",
+          "Vlož guľôčku a otáčaj ceruzkou. Keď pohárik vystúpi, pripni štipec na vyčnievajúci koniec tak, aby sa jeho rúčky opreli o horný okraj bočnice. Pri spúšťaní drž os a odopni štipec.",
+          "M263 58L247 14L257 10L273 52Z:r M214 130V81M205 90L214 81L223 90:n"
+        ]
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Autíčko na gumičku",
+      "cat": "Stroje",
+      "time": "45",
+      "mat": [
+        "Kartón 16 × 8 cm",
+        "4 kartónové kolesá s priemerom 6 cm",
+        "2 tupé osky po 13 cm",
+        "slamka s otvorom širším než osky",
+        "gumička s dĺžkou asi 10 cm",
+        "páska a lepiaca hmota"
+      ],
+      "warn": "Dospelý vyreže diely a prepichne stredy. Použi nepoškodenú gumičku, naťahuj ju len mierne a drž tvár bokom.",
+      "why": "Napnutá gumička roztočí zadnú os. Ak kolesá prešmykujú, vyskúšaj drsnejšiu podlahu. Ak auto zatáča, skontroluj stredy kolies.",
+      "steps": [
+        [
+          "Vyrob podvozok",
+          "Pozeráš sa na spodok auta. Dospelý vyreže zo stredu zadnej krátkej hrany výrez široký 4 cm a hlboký 5 cm. Zostanú dva pásy široké 2 cm.",
+          "M64 42H256V138H64V114H124V66H64Z:s"
+        ],
+        [
+          "Ulož nápravy",
+          "Prilep vpredu 7 cm slamky a vzadu dva kúsky po 1,5 cm na bočné pásy. Stredy sú 2 cm od koncov auta. Cez slamky prevleč osky, ktoré musia byť rovnobežné.",
+          "M88 15V164M232 15V164:n M82 46H94V63H82ZM82 117H94V134H82ZM226 48H238V132H226Z:t"
+        ],
+        [
+          "Nasaď kolesá",
+          "Na každú osku nasaď dve kolesá. Nechaj 3 mm medzeru od podvozka. Zvonka ich pevne spoj s oskami lepiacou hmotou. Pri ručnom potlačení sa musia točiť aj osky.",
+          "M52 22H124V34H52ZM52 146H124V158H52ZM196 22H268V34H196ZM196 146H268V158H196Z:n"
+        ],
+        [
+          "Pridaj pohon",
+          "Jeden koniec gumičky prilep k podvozku 4 cm od prednej hrany, druhý k stredu zadnej osky. Páska sa nesmie dotýkať slamiek. Polož auto na kolesá, potiahni ho trochu dozadu a pusť.",
+          "M88 86L208 83V97L88 94Z:r M200 76H214V104H200Z:y"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Slamková raketa",
+      "cat": "Vzduch",
+      "time": "15",
+      "mat": [
+        "Papier 9 × 6 cm",
+        "slamka",
+        "ceruzka o trochu hrubšia než slamka",
+        "páska",
+        "2 papierové trojuholníky so stranou 2 cm"
+      ],
+      "warn": "Použi iba papierovú špičku. Mier do voľného priestoru mimo tváre, ľudí a zvierat. Cez slamku len vydychuj.",
+      "why": "Vzduch tlačí na uzavretý koniec a raketu urýchli. Porovnaj tri lety s krídelkami a tri bez nich. Ktorá verzia letí rovnejšie?",
+      "steps": [
+        [
+          "Zroluj papier",
+          "Papier obtoč okolo ceruzky tak, aby vznikla rúrka dlhá 9 cm. Prelep dlhý spoj a ceruzku vytiahni.",
+          "M89 72H237V108H89Z:w M89 94H237:n"
+        ],
+        [
+          "Utesni nos",
+          "Na jednom konci splošti posledný centimeter, dvakrát ho prehni a prelep. Skontroluj, že na špičke nezostala dierka.",
+          "M227 72L253 85V95L227 108Z:r"
+        ],
+        [
+          "Prilep krídelká",
+          "Na každom trojuholníku prehni 4 mm široký okraj. Za tieto okraje ich prilep oproti sebe na otvorený koniec rúrky.",
+          "M90 72V36L131 72ZM90 108V144L131 108Z:t"
+        ],
+        [
+          "Odštartuj",
+          "Zasuň slamku asi do polovice rúrky. Raketa sa musí voľne zosunúť. Namier mierne nahor a krátko fúkni.",
+          "M20 85H158V95H20Z:y M263 90H300M290 80L300 90L290 100:n"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Papierová helikoptéra",
+      "cat": "Vzduch",
+      "time": "10",
+      "mat": [
+        "Papier 6 × 18 cm",
+        "pravítko",
+        "ceruzka",
+        "nožnice",
+        "páska"
+      ],
+      "warn": "Strihajte spolu s dospelým. Púšťaj z výšky vystretej ruky, zostaň na podlahe.",
+      "why": "Lopatky odkláňajú vzduch a helikoptéra sa pri páde roztočí. Skráť ich obe o 1 cm a porovnaj čas pádu.",
+      "steps": [
+        [
+          "Rozdeľ pás",
+          "Polož papier na výšku. Od horného okraja odmeraj 8 cm. Pozdĺž stredu hornej časti nakresli čiaru a po nej nastrihni papier.",
+          "M134 10H186V166H134Z:w M160 10V79:r"
+        ],
+        [
+          "Zúž trup",
+          "Vo výške 9 cm od vrchu nastrihni z každej strany 2 cm smerom k stredu. Pozor, prostredné 2 cm musia ostať spojené.",
+          "M134 88H151M169 88H186:r M151 88V166M169 88V166:n"
+        ],
+        [
+          "Poskladaj vrtuľu",
+          "Spodné vonkajšie pásy zlož na stred a prelep. Ľavú hornú lopatku ohni k sebe a pravú od seba, obe do pravého uhla. Farebné šípky ukazujú opačné smery ohybu.",
+          "M151 89H169V166H151Z:y M146 65L74 109L62 93L135 49Z:t M174 45L246 17L254 33L182 61Z:r"
+        ],
+        [
+          "Pusť ju",
+          "Spodný centimeter trupu prehni nahor a zaisti páskou. Chyť za trup, zdvihni nad hlavu a pusti bez hodenia.",
+          "M151 150H169V166H151Z:r M207 103V153M197 143L207 153L217 143:n"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Hydraulický zdvihák",
+      "cat": "Voda",
+      "time": "30",
+      "mat": [
+        "2 nové plastové striekačky po 20 ml bez ihiel",
+        "priehľadná hadička 35 cm tesne pasujúca na koncovky",
+        "miska s vodou",
+        "pevný pohár",
+        "lepiaca páska",
+        "papierová plošina 6 × 6 cm"
+      ],
+      "warn": "Pracujte nad táckou mimo elektriny. Použi výlučne striekačky bez ihiel. Ak piest kladie odpor, netlač silou.",
+      "why": "Voda prenáša tlak do druhého valca. Pri rovnakých striekačkách sa piesty posunú približne rovnako. Pružný chod často spôsobuje vzduch v hadičke.",
+      "steps": [
+        [
+          "Naplň pohon",
+          "Nasuň hadičku na prvú striekačku. Voľný koniec ponor do vody. Niekoľkokrát pomaly natiahni a vytlač vodu, až v hadičke nezostanú bubliny. Nakoniec natiahni 15 ml.",
+          "M36 69H122V105H36Z:w M55 73H121V101H55Z:b M15 87H55M55 73V101M15 72V102:n"
+        ],
+        [
+          "Spoj okruh",
+          "Druhý piest zatlač úplne dovnútra. Pod hladinou nasaď plnú hadičku na druhú striekačku. Obe vyber a osušte.",
+          "M122 87Q151 87 151 133T224 141V117:bline M206 50H242V119H206Z:w M210 111H238M224 111V60M210 60H238:n"
+        ],
+        [
+          "Postav zdvihák",
+          "Druhú striekačku prilep zvonka k pevnému poháru koncovkou nadol. Hadička musí mať pod ňou miesto na ohyb. Vrch piesta má byť nad okrajom pohára. Prilep naň plošinu.",
+          "M246 76H306L298 158H250Z:y M189 49H259V59H189Z:t M203 84H264V98H203Z:r"
+        ],
+        [
+          "Zdvihni papier",
+          "Polož na plošinu malú papierovú figúrku. Pomaly zatlač prvý piest o 5 ml. Na návrat jemne zatlač druhý piest, kým prvý voľne ustupuje.",
+          "M176 76V23M168 32L176 23L184 32:n M206 40L224 16L242 40Z:r"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Most z harmoniky",
+      "cat": "Stavby",
+      "time": "15",
+      "mat": [
+        "2 rovnako vysoké knihy",
+        "2 listy A4",
+        "pravítko",
+        "ľahké drevené kocky"
+      ],
+      "warn": "Stavaj nízko na stole. Kocky ukladaj po jednej a ruky drž mimo priestoru pod mostom.",
+      "why": "Záhyby zväčšia výšku prierezu, takže sa papier ťažšie ohýba. Skús rovnaký most s menšími záhybmi.",
+      "steps": [
+        [
+          "Postav brehy",
+          "Polož dve knihy rovnobežne tak, aby medzi vnútornými okrajmi zostala medzera 18 cm.",
+          "M16 104H86V151H16ZM234 104H304V151H234Z:t M22 119H79M242 119H298:n"
+        ],
+        [
+          "Otestuj rovný list",
+          "Prelož voľne cez medzeru prvý list dlhšou stranou z brehu na breh. Skús na stred položiť jednu kocku. Zapíš, koľko kociek most unesie. Potom list odlož.",
+          "M44 102Q160 139 276 102:n"
+        ],
+        [
+          "Poskladaj druhý list",
+          "Na kratších hranách vyznač každé 3 cm bod. Spoj protiľahlé body pozdĺž listu. Skladaj po čiarach striedavo hore a dole. Hore vidíš tvar pri pohľade z konca.",
+          "M55 53L85 26L115 53L145 26L175 53L205 26L235 53L265 26:y"
+        ],
+        [
+          "Zmeraj nosnosť",
+          "Harmoniku trochu roztiahni a polož na knihy tak, aby záhyby smerovali z brehu na breh. Na stred cez viac záhybov polož kocku a postupne pridávaj ďalšie.",
+          "M40 88H280V103H40Z:y M144 56H176V87H144Z:r"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Lanovka na šnúrke",
+      "cat": "Stroje",
+      "time": "20",
+      "mat": [
+        "Šnúrka 1 m",
+        "slamka 8 cm",
+        "2 krátke šnúrky po 25 cm",
+        "papierový pohárik",
+        "páska",
+        "2 pevné podpery"
+      ],
+      "warn": "Dospelý upevní dráhu nízko nad stolom mimo priechodu. Po hre šnúrky odložte.",
+      "why": "Po svahu ťahá kabínku nadol gravitácia. Trenie medzi slamkou a šnúrkou ju brzdí. Porovnaj hladkú šnúru a vlnu.",
+      "steps": [
+        [
+          "Priprav košík",
+          "Na dve protiľahlé strany pohárika prilep konce prvej krátkej šnúrky tak, aby vzniklo ucho. Druhé ucho urob o kúsok vedľa prvého.",
+          "M117 103H203L194 154H126Z:y M122 104L132 60L187 104M137 104L188 66L199 104:n"
+        ],
+        [
+          "Zaves kabínku",
+          "Vrchol každého ucha prelep na iný koniec slamky. Nezakry otvory. Pri zdvihnutí by mal pohárik visieť rovno.",
+          "M112 48L209 60L207 74L110 62Z:t"
+        ],
+        [
+          "Natiahni trať",
+          "Prevleč metrovú šnúrku cez slamku. Dospelý ju napne medzi podperami asi 80 cm od seba. Jeden koniec nech je o 15 cm vyššie. Pod košíkom nechaj voľno.",
+          "M17 33L302 80:n M14 23V163M305 67V163:n"
+        ],
+        [
+          "Skúšobná jazda",
+          "Posuň kabínku k vyššiemu koncu a pusť. Ak stojí, napni dráhu alebo mierne zvýš rozdiel výšok. Pridaj ľahký papierový náklad.",
+          "M222 35L275 44L261 31M275 44L259 52:r"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Vodné koleso",
+      "cat": "Voda",
+      "time": "35",
+      "mat": [
+        "2 kruhy z plastového viečka s priemerom 9 cm",
+        "6 plastových lopatiek 4 × 3 cm",
+        "tupá oska 20 cm",
+        "vodoodolná páska",
+        "plastová nádoba široká 14 cm",
+        "džbán vody"
+      ],
+      "warn": "Dospelý vystrihne a zahladí všetky hrany a prepichne stredy. Pracujte nad drezom.",
+      "why": "Prúd vody pôsobí na lopatky mimo osi a vytvára otáčavý účinok. Čo sa stane, keď prúd presunieš na ľavú stranu?",
+      "steps": [
+        [
+          "Priprav boky",
+          "Na oboch kruhoch označ stred. Dospelý spraví tesný otvor pre os. Na jednom kruhu vyznač šesť bodov ako na hodinách pri 12, 2, 4, 6, 8 a 10.",
+          "M160 24A65 65 0 1 1 159.9 24Z:w M155 89H165M160 84V94:n"
+        ],
+        [
+          "Prilep lopatky",
+          "Od každého bodu smerom do stredu prilep 3 cm hranu lopatky. Lopatky stoja kolmo na kruh a sú široké 4 cm. Páskou ich upevni z oboch strán.",
+          "M160 24V67M217 56L179 78M217 122L179 100M160 154V111M103 122L141 100M103 56L141 78:bline"
+        ],
+        [
+          "Vlož os",
+          "Prilep druhý kruh na voľné hrany lopatiek. Os prestrč stredmi a upevni páskou k obom kruhom. Polož ju cez okraje nádoby. Koleso sa nesmie dotýkať dna.",
+          "M16 86H304V93H16Z:y M49 94V170H271V94:n"
+        ],
+        [
+          "Roztoč mlyn",
+          "Pomaly lej vodu z malej výšky na pravú stranu kolesa medzi bočné kruhy. Ak sa netočí, skontroluj, či sa os môže voľne kotúľať a rukou ju vráť na stred nádoby.",
+          "M207 9V48M197 37L207 48L217 37:bline"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Hojdačková váha",
+      "cat": "Stroje",
+      "time": "15",
+      "mat": [
+        "Pravítko 30 cm",
+        "okrúhla ceruzka",
+        "lepiaca páska",
+        "3 rovnaké veľké kocky"
+      ],
+      "warn": "Pracuj na stole a konce pravítka nestláčaj prudko.",
+      "why": "Pri dvojnásobnej hmotnosti stačí polovičná vzdialenosť od osi. Kam posunieš dvojicu, keď jednu kocku presunieš na 8 cm od osi?",
+      "steps": [
+        [
+          "Upevni podperu",
+          "Polož ceruzku na stôl smerom od seba. Oba konce prilep páskou, aby sa nekotúľala. Na nákrese sa pozeráš na jej koniec.",
+          "M160 106A19 19 0 1 1 159.9 106Z:y M32 145H288:n"
+        ],
+        [
+          "Nájdi rovnováhu",
+          "Polož pravítko naprieč cez ceruzku značkou 15 cm nad jej stred. Ak jedna strana padá, pravítko mierne posuň, až sa vyváži.",
+          "M25 92H295V106H25Z:t M70 92V100M115 92V100M160 92V100M205 92V100M250 92V100:n"
+        ],
+        [
+          "Nalož jednu stranu",
+          "Prstom podopri pravítko. Naľavo polož jednu kocku stredom 10 cm od podpery, teda približne na značku 5 cm.",
+          "M55 61H85V92H55Z:r"
+        ],
+        [
+          "Vyváž kocky",
+          "Vpravo postav dve rovnaké kocky na seba 5 cm od podpery, na značku 20 cm. Opatrne uvoľni prst. Polohu mierne dolaď.",
+          "M190 61H220V92H190ZM190 30H220V61H190Z:y"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Tunel pre autíčko",
+      "cat": "Stavby",
+      "time": "10",
+      "mat": [
+        "3 listy A4",
+        "lepiaca páska",
+        "tenký kartón 22 × 22 cm",
+        "papierové poháriky"
+      ],
+      "warn": "Použi len ľahké predmety. Nestavaj na konci stola.",
+      "why": "Zrolovaný papier sa pri zaťažení zhora ťažšie prehne. Porovnaj valec s rovnakým listom poskladaným na hranol.",
+      "steps": [
+        [
+          "Zroluj stĺp",
+          "Zroluj list A4 tak, aby valec mal výšku 21 cm a priemer asi 8 cm. Okraje sa prekryjú o 4 až 5 cm. Spoj prelep páskou.",
+          "M40 43H99V151Q69 164 40 151Z:y M40 43Q69 27 99 43Q69 59 40 43Z:w"
+        ],
+        [
+          "Pridaj ďalšie dva",
+          "Rovnako zroluj ďalšie dva listy. Skontroluj, či majú všetky tri stĺpy rovnakú výšku a rovné okraje.",
+          "M221 43H280V151Q250 164 221 151Z:y M221 43Q250 27 280 43Q250 59 221 43Z:w M132 27H188V133Q160 146 132 133Z:t"
+        ],
+        [
+          "Postav tunel",
+          "Dva stĺpy daj dopredu 12 cm od seba od stredu po stred. Tretí postav 10 cm za nimi v strede. Polož navrch kartón. Pod strechou prejdi malým autíčkom širokým do 3 cm.",
+          "M25 40L98 14H222L295 40V48H25Z:s"
+        ],
+        [
+          "Skús zaťaženie",
+          "Na strechu nad stred trojuholníka polož prázdny pohárik. Pridávaj ďalšie po jednom. Ak sa stĺp pokrčí, skonči.",
+          "M144 5H176L172 31H148Z:r"
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Stolový klzák",
+      "cat": "Vzduch",
+      "time": "15",
+      "mat": [
+        "Štvorec papiera 15 × 15 cm",
+        "pravítko",
+        "lepiaca páska",
+        "slamka"
+      ],
+      "warn": "Na hladkom stole uvoľni dráhu a fúkaj od ľudí. Slamku si s nikým nevymieňaj.",
+      "why": "Prúd vzduchu odovzdá papieru časť svojej hybnosti. Ide o klzák po stole. Porovnaj dojazd na hladkom stole a na obruse.",
+      "steps": [
+        [
+          "Vyznač stred",
+          "Prelož štvorec na polovicu, otvor ho a zopakuj v druhom smere. Priesečník ukazuje stred. Papier vyrovnaj.",
+          "M90 20H230V160H90Z:w M90 90H230M160 20V160:n"
+        ],
+        [
+          "Zlož rohy",
+          "Prelož všetky štyri rohy presne do stredu. Vznikne menší štvorec otočený na špičku. Záhyby uhlaď.",
+          "M90 90L160 20L230 90L160 160Z:y M90 90H230M160 20V160:n"
+        ],
+        [
+          "Spoj cípy",
+          "Krátkym kúskom pásky spoj štyri cípy v strede. Voľné okraje nech neodstávajú. Polož model páskou hore.",
+          "M143 81H177V99H143Z:t"
+        ],
+        [
+          "Rozbehni model",
+          "Slamku drž tesne nad stolom 2 cm pred hranou. Fúkni vodorovne na hranu. Model sa bude kĺzať po stole. Potom ho otoč a zopakuj.",
+          "M12 82H72V97H12Z:r M75 90H102M95 83L102 90L95 97:n"
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Pokus s kyvadlom",
+      "cat": "Stroje",
+      "time": "15",
+      "mat": [
+        "Šnúrka 40 cm",
+        "malá zabalená guľka plastelíny",
+        "páska",
+        "pravítko",
+        "stopky"
+      ],
+      "warn": "Dospelý drží šnúrku mimo krku a po pokuse ju odloží. Guľôčku vychyľuj len o pár centimetrov.",
+      "why": "Kratšie kyvadlo kmitá rýchlejšie. Skús dĺžku 7,5 cm. Pri malom vychýlení by malo desať kmitov trvať približne polovicu času oproti 30 cm.",
+      "steps": [
+        [
+          "Vyrob závažie",
+          "Zabaľ štipku plastelíny do pásky. Koniec šnúrky prilep viacerými vrstvami pásky ku guľôčke. Skontroluj, či dobre drží.",
+          "M160 127A17 17 0 1 1 159.9 127Z:r"
+        ],
+        [
+          "Nastav dĺžku",
+          "Dospelý uchopí šnúrku 30 cm od stredu guľôčky. Nech drží ruku pevne, napríklad opretú o okraj stola. Guľôčka musí visieť voľne.",
+          "M160 20V129:n M147 13H173V24H147Z:y"
+        ],
+        [
+          "Zmeraj desať kmitov",
+          "Posuň guľôčku asi 4 cm nabok a pusť bez strčenia. Spusti stopky. Jeden kmit je cesta tam aj späť do rovnakej krajnej polohy. Odmeraj desať kmitov.",
+          "M160 22L112 134M160 22L208 134:n M107 149Q160 174 213 149M201 146L213 149L207 161:t"
+        ],
+        [
+          "Porovnaj dĺžky",
+          "Teraz skráť voľnú dĺžku na 15 cm. Vychýľ guľôčku asi 2 cm a rovnako zmeraj desať kmitov. Oba časy vydeľ desiatimi.",
+          "M160 73A12 12 0 1 1 159.9 73Z:t"
+        ]
+      ]
+    }
+  ]
+}
