@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 3,
+  "version": 4,
   "projects": [
     {
       "id": 0,
@@ -595,6 +595,161 @@
           "Presuň kocku",
           "Pred jazdca polož papierovú kocku. Zatlač prvý piest z 15 na 10 ml. Na návrat jemne zatlač späť druhý piest. Prvý pritom musí mať priestor vysunúť sa.",
           "M226 76H254V104H226Z:y M259 90H291M282 81L291 90L282 99:n"
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Robotická ruka s tromi prstami",
+      "cat": "Mechanika",
+      "time": "60",
+      "mat": [
+        "Pevný kartón 12 × 15 cm na dlaň",
+        "Tenký tvrdý papier: 3 pásy široké 2 cm, dlhé 10, 12 a 11 cm",
+        "Slamka, 9 kusov po 15 mm",
+        "3 bavlnené šnúrky po 35 cm",
+        "Páska, pravítko, nožnice",
+        "3 papierové štítky na konce šnúrok"
+      ],
+      "warn": "Dospelý vystrihuje kartón a pomôže so slamkami. Šnúrky neomotávaj okolo prstov ani krku. Prsty ruky ohýbaj iba mierne a chytaj výlučne ľahké mäkké predmety.",
+      "why": "Šnúrka nahrádza šľachu, ktorá ťahom ohýba jednotlivé články prsta. Pokus: najskôr skús zdvihnúť papierovú guľu jedným prstom a potom tromi prstami. Pridaj ďalší prst alebo zmeň polohu slamky a porovnaj pohyb.",
+      "steps": [
+        [
+          "Vyrob dlaň a pohyblivé prsty",
+          "Dospelý vystrihne dlaň 12 × 15 cm a tri papierové pásy so zaoblenými koncami. Na pásoch označ posledný 1 cm na prilepenie k dlani. Zvyšnú dĺžku rozdeľ na tri približne rovnaké články. Vyznač dva jemné priečne ohyby a prsty prilep vedľa seba na horný okraj dlane. Ohyby nesmú byť prelepené.",
+          "M86 90H234V169H86Z:s M95 90V35H125V90Z:w M145 90V12H175V90Z:w M195 90V24H225V90Z:w M95 53H125M95 71H125M145 38H175M145 64H175M195 46H225M195 68H225:n"
+        ],
+        [
+          "Priprav vodiace články",
+          "Na každý článok prsta na vnútornej strane pripevni jeden 15 mm kúsok slamky páskou. Všetky tri rúrky na prste majú smerovať po jeho dĺžke. Od ohybov nechaj pár milimetrov voľných. Prst musí ísť ohnúť bez prekážky.",
+          "M106 39H114V49H106Z:b M106 57H114V66H106Z:b M106 75H114V85H106Z:b M156 17H164V32H156Z:b M156 44H164V58H156Z:b M156 69H164V84H156Z:b M206 30H214V42H206Z:b M206 51H214V63H206Z:b M206 73H214V86H206Z:b"
+        ],
+        [
+          "Prevleč šľachy",
+          "Prilep koniec každej šnúrky ku špičke samostatného prsta. Druhý koniec prevleč cez všetky tri slamky a veď rovno nadol cez dlaň. Na koniec prilep papierový štítok, za ktorý sa dá ťahať. Šnúrky nesmú byť spojené. Skontroluj, či sa každá voľne posúva.",
+          "M110 35V156M160 12V156M210 24V156:r M100 150H120V167H100Z:r M150 150H170V167H150Z:r M200 150H220V167H200Z:r"
+        ],
+        [
+          "Vyskúšaj úchop a zlepšuj",
+          "Ruku polož dlaňou hore na stôl. Pomaly potiahni za jeden štítok a sleduj dva ohyby prsta. Povoľ šnúrku a ručne prst vyrovnaj. Medzi prsty vlož mäkkú papierovú guľu a zatiahni za tri štítky naraz. Výzva: uprav polohu vodiacej slamky, aby bol úchop presnejší.",
+          "M72 107V150M64 141L72 150L80 141:r M247 107V150M239 141L247 150L255 141:r M251 40Q272 53 250 78M251 67L250 78L262 75:r"
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Remeňová prevodovka 3 : 1",
+      "cat": "Mechanika",
+      "time": "65",
+      "mat": [
+        "Pevný dvojitý kartón 30 × 18 cm",
+        "Kartonový kruh Ø 40 mm a kruh Ø 120 mm, každý z troch zlepených vrstiev",
+        "Dve dvojice väčších okrajových kruhov Ø 50 mm a Ø 130 mm",
+        "2 papierové spojovacie nity s oblým koncom",
+        "Mäkká textilná páska asi 55 cm, tenká lepiaca páska",
+        "2 malé papierové značky, pravítko"
+      ],
+      "warn": "Dospelý vyreže kruhy a pripraví otvory. Žiadny motor ani silne napnutá guma. Otáčaj rukou pomaly, prsty nedávaj medzi remeň a koleso. Pri zadrhnutí prestaň. Všetky drobné diely odlož po hre.",
+      "why": "Malé koleso s priemerom 40 mm má tretinový obvod oproti 120 mm kolesu. Bez prešmykovania tri otáčky malého prenesú približne jednu otáčku veľkého. Výzva: zmeraj chybu pri šiestich otáčkach. Vysvetli, prečo príliš voľný remeň prešmykuje.",
+      "steps": [
+        [
+          "Rozmeraj základňu",
+          "Na podstavec 30 × 18 cm nakresli vodorovnú stredovú čiaru 9 cm od dolnej hrany. Na nej označ stredy 6 cm a 18 cm od ľavého okraja; ich vzdialenosť je 12 cm. Dospelý pripraví dva otvory pre papierové nity. Nity musia stáť kolmo a nepretŕčať ostro pod dosku.",
+          "M10 15H310V165H10Z:s M20 90H300:n M70 85A5 5 0 1 1 69.9 85Z:r M190 85A5 5 0 1 1 189.9 85Z:r"
+        ],
+        [
+          "Zostav dve remenice",
+          "Na každý malý a veľký stredový kruh prilep z oboch strán príslušné väčšie okrajové kruhy. Vznikne obvodová drážka široká ako tri vrstvy kartónu. Stredy všetkých vrstiev presne zarovnaj. Nasaď remenice na papierové nity, medzi spodný okraj a základňu pridaj papierový krúžok. Nity upevni voľne, aby sa remenice samostatne otáčali.",
+          "M70 65A25 25 0 1 1 69.9 65Z:w M70 70A20 20 0 1 1 69.9 70Z:y M190 25A65 65 0 1 1 189.9 25Z:w M190 30A60 60 0 1 1 189.9 30Z:t M70 86A4 4 0 1 1 69.9 86Z:n M190 86A4 4 0 1 1 189.9 86Z:n"
+        ],
+        [
+          "Nasaď textilný remeň",
+          "Mäkkú textilnú pásku veď okolo oboch drážok bez prekríženia. Skráť ju podľa skutočnej dĺžky a konce prelož cez seba asi 1 cm, spoj tenkou páskou. Remeň má priliehať, ale nesmie tlačiť remenice k sebe. Ak prešmykuje, uprav jeho dĺžku a rukou skús pomalé otočenie. Bez remeňa sa musia obe kolesá naďalej točiť voľne.",
+          "M63 71L170 33A60 60 0 1 1 170 147L63 109A20 20 0 1 1 63 71:n"
+        ],
+        [
+          "Zmeraj pomer prevodu",
+          "Na horný okraj oboch remeníc nalep malú papierovú značku. Otoč malou remenicou presne trikrát a počítaj otáčky veľkej. Pri dobrom prenose sa značka na veľkej vráti približne do východiska. Skús teraz šesť otáčok a potom otoč veľkým kolesom. Zapíš, čo sa zmenilo.",
+          "M67 68H73V78H67Z:r M187 32H193V42H187Z:r M32 125Q17 90 32 55M23 63L32 55L34 67:r M266 45Q285 90 266 135M265 123L266 135L277 130:r"
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Kľukový automat – tancujúci robot",
+      "cat": "Mechanika",
+      "time": "60",
+      "mat": [
+        "Kartónová škatuľa približne 20 × 12 × 15 cm",
+        "2 kartónové kruhy Ø 60 mm",
+        "Tupá ceruzka dlhá aspoň 16 cm na os",
+        "Pevná papierová rúrka približne 12 cm dlhá",
+        "Slamka na vodiace puzdro a kartónový kotúč Ø 25 mm",
+        "Tvrdý papier na robota, kartónový kruh Ø 50 mm na ručné koliesko",
+        "Páska, lepidlo na papier, pravítko"
+      ],
+      "warn": "Otvory a rezanie robí dospelý. Otáčaj ručným kolieskom pomaly. Dovnútra mechanizmu počas pohybu nedávaj prsty. Robot musí zostať pevne prichytený k posuvnej rúrke.",
+      "why": "Výstredná vačka mení otáčanie na pravidelný posuv hore a dole. Pri otvore vzdialenom 10 mm od stredu kruhu je zdvih približne 20 mm. Výzva: zmeraj pohyb pravítkom a skús ďalší kotúč s otvorom 5 mm mimo stredu. Porovnaj zdvihy.",
+      "steps": [
+        [
+          "Vyrob skrinku s ložiskami",
+          "Škatuľu postav na dlhú stranu, aby bola vysoká 15 cm. Na protiľahlých bočných stenách širokých 12 cm vyznač presný stred šírky a výšku 6 cm od podstavy. Dospelý pripraví otvory pre ceruzku. Na veku vyznač bod zvislo nad stredom osi. Dospelý pripraví otvor pre krátke vodiace puzdro.",
+          "M32 43H288V164H32Z:s M44 54H276V153H44Z:w M42 115H278:n M32 111H44V119H32Z:r M276 111H288V119H276Z:r M150 43H170V54H150Z:b"
+        ],
+        [
+          "Vyrob výstrednú vačku",
+          "Zlep dva kruhy Ø 60 mm. Na kruhu označ stred a druhý bod 10 mm vedľa. Dospelý v druhom bode pripraví otvor tak, aby kotúč pevne sedel na ceruzke. Zasuň ceruzku cez škatuľu a kotúč upevni v strede jej šírky. Na vonkajší koniec ceruzky pripevni kartónové ručné koliesko. Pri otáčaní nesmie kotúč drhnúť o steny.",
+          "M160 86A30 30 0 1 1 159.9 86Z:y M160 113A3 3 0 1 1 159.9 113Z:n M160 116H170:n M170 113A3 3 0 1 1 169.9 113Z:r M288 90H303V140H288Z:t"
+        ],
+        [
+          "Zostav posuvnú figúrku",
+          "Vodiace puzdro zo slamky pripevni zvislo do otvoru vo veku. Zvoľ papierovú rúrku tak, aby sa v puzdre ľahko posúvala bez kývania. Na dolný koniec rúrky prilep vodorovný kartónový kotúč Ø 25 mm, ktorý sa opiera o vačku. Rúrku vlož zdola pred zatvorením veka. Hore pripevni papierového robota. Puzdro musí držať rúrku aj v najvyššej polohe.",
+          "M156 3H164V87H156Z:b M146 84H174V89H146Z:t M150 13H170V32H150Z:y M140 33H180V52H140Z:t M130 33H140V45H130Z:s M180 33H190V45H180Z:s M144 52H154V61H144Z:s M166 52H176V61H166Z:s"
+        ],
+        [
+          "Rozhýb robota a meraj",
+          "Ručným kolieskom sprav jednu pomalú otáčku. Vačka musí dvíhať kotúč s robotom a pri ďalšom otáčaní ho vlastná hmotnosť vráti nadol. Ak sa rúrka zasekne, uprav rovnosť puzdra. Na zadnú stenu za robotom pripevni papier s ryskami po 5 mm. Zmeraj rozdiel medzi hornou a dolnou polohou.",
+          "M206 14V74M198 22L206 14L214 22M198 66L206 74L214 66:r M220 12V76M220 20H229M220 30H226M220 40H229M220 50H226M220 60H229M220 70H226:n M266 78Q252 114 266 144M257 137L266 144L270 133:r"
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Dvojosové bludisko s nakláňaním",
+      "cat": "Mechanika",
+      "time": "80",
+      "mat": [
+        "Pevný kartón na podstavec 30 × 24 cm",
+        "Dvojitý kartónový rám 26 × 20 cm s otvorom 22 × 16 cm",
+        "Vnútorná vanička 21 × 15 cm, okraj vysoký 20 mm",
+        "4 kartónové podpery vysoké 5 cm",
+        "4 tupé papierové spojovacie nity",
+        "Pásy kartónu vysoké 20 mm na steny, lepidlo",
+        "Papierová gulička Ø asi 15 mm",
+        "Pevná priehľadná fólia na zakrytie vaničky"
+      ],
+      "warn": "Rezanie rámov, otvory a ostré časti robí dospelý. Použi len ľahkú papierovú guličku uzavretú pod priehľadným krytom. Nakláňaj pomaly a malé nity po hre ulož mimo dosahu mladších detí.",
+      "why": "Vonkajší rám sa otáča okolo jednej osi, vnútorná vanička okolo kolmej osi. Tak vieš zmeniť sklon ľubovoľným smerom. Výzva: navrhni novú cestu s tromi zákrutami a zmeraj, koľko sekúnd potrebuješ od štartu do cieľa bez nárazu do steny.",
+      "steps": [
+        [
+          "Zostav vonkajší rám",
+          "Dospelý vyreže podstavec 30 × 24 cm a rám vonkajšieho rozmeru 26 × 20 cm s otvorom 22 × 16 cm. Naľavo a napravo pod rámom prilep dve pevné podpery vysoké 5 cm; ďalšie dve použi na ich spevnenie. Rám nech má po oboch stranách miesto na otáčanie. Dospelý upevní jeho dlhšiu os v stredoch ľavej a pravej strany pomocou dvoch voľných nitov. Rám sa musí kývať dopredu a dozadu o malý uhol.",
+          "M6 9H314V171H6Z:s M24 70H39V112H24Z:n M281 70H296V112H281Z:n M40 18H280V162H40Z:t M62 36H258V144H62Z:w M37 87H48V95H37Z:r M272 87H283V95H272Z:r"
+        ],
+        [
+          "Vlož vnútornú vaničku",
+          "Z kartónu vyrob vaničku 21 × 15 cm, po obvode prilep 20 mm vysoké okraje. Vlož ju do otvoru rámu s medzerou približne 5 mm po celom obvode. Dospelý spojí jej predný a zadný stred s rámom ďalšími dvoma voľnými nitmi. Táto druhá os je kolmá na prvú. Vyskúšaj samostatne oba pohyby. Vanička sa nesmie o rám odierať.",
+          "M68 41H252V139H68Z:w M73 46H247V134H73Z:b M156 32H164V47H156Z:r M156 133H164V148H156Z:r"
+        ],
+        [
+          "Vytvor labyrint",
+          "Do vaničky prilep kartónové pásiky vysoké 20 mm tak, aby vytvorili aspoň tri zákruty. Medzery medzi stenami nech sú široké aspoň 25 mm, aby papierová gulička voľne prešla. Na protiľahlých koncoch vyznač štart a cieľ. Vlož papierovú guličku a na celý horný okraj vaničky prilep priehľadnú fóliu. Gulička zostane vnútri aj pri naklonení.",
+          "M83 47H91V103H83Z:s M120 74H128V133H120Z:s M158 47H166V100H158Z:s M196 74H204V133H196Z:s M102 59A7 7 0 1 1 101.9 59Z:y M230 117H242V131H230Z:t"
+        ],
+        [
+          "Ovládaj dve osi",
+          "Jednou rukou jemne nakláňaj okraj vonkajšieho rámu, druhou okraj vnútornej vaničky. Guličku veď od štartu k cieľu a drž ju pod fóliou. Rám drž približne vodorovne, nakláňaj ho len o pár stupňov. Výzva: prekonaj vlastný čas, potom nakresli zložitejší labyrint na ďalšiu vaničku.",
+          "M16 65V116M9 73L16 65L23 73M9 107L16 116L23 107:r M100 156H220M108 148L100 156L108 164M212 148L220 156L212 164:r"
         ]
       ]
     }
